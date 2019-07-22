@@ -7,7 +7,6 @@
 
 ## Extension Roles
 
-* configuration provider (meaningless without other provider)
 * theme provider (themes, colors)
 * menu provider
 * keybinding provider
