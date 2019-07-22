@@ -22,7 +22,7 @@
 * debugger provider (debuggers, breakpoints)
 * snippet provider
 
-## Intersection of Interaction with extensions
+## Intersection of Interaction with Extensions
 
 * manifest (package.json)
 * API (called by extensions)
