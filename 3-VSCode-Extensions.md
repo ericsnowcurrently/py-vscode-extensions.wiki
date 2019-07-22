@@ -7,27 +7,8 @@
 
 ## Intersection of Interaction with extensions
 
-### [Manifest](https://code.visualstudio.com/api/references/extension-manifest) (package.json)
-
-required:
-
-* name
-* version
-* publisher
-* engines
-
-### API (called by extensions)
-
-* ...
-
-### API (hooks called by VS Code)
-
-* ...
-
-### Language Server
-
-...
-
-### Debugger
-
-...
+* manifest (package.json)
+* API (called by extensions)
+* API (hooks called by VS Code)
+* Language Server
+* Debugger
