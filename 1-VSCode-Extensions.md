@@ -7,9 +7,14 @@
 
 ## Intersection of Interaction with extensions
 
-### package.json
+### [Manifest](https://code.visualstudio.com/api/references/extension-manifest) (package.json)
 
-* ...
+required:
+
+* name
+* version
+* publisher
+* engines
 
 ### API (called by extensions)
 
