@@ -13,7 +13,7 @@
 * view provider
 * command provider
 * task provider
-* problem matching provider
+* problem matcher provider
 * language provider
    * language config provider
    * config defaults provider
