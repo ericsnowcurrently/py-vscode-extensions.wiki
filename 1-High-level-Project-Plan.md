@@ -16,11 +16,17 @@ The goal is to get a minimal-but-functional tool/library out there first.  Then 
 The [design page](https://github.com/ericsnowcurrently/py-vscode-extensions/wiki/2-Design) covers the specifics of what is included in each phase.
 The [project page](https://github.com/ericsnowcurrently/py-vscode-extensions/projects/1) covers the specific tasks.
 
-The initial Proof-of-Concept will support the following:
-* tool to init a project
-* tool to generate a viable extension
-* (Python API)
-* (Py-TS backend)
+### Proof-of-Concept
+
+The "core" phase will start with an effort to quickly deliver a proof-of-concept, followed by a second:
+
+1. generate an installable extension with no code (effectively manifest-only)
+   * tool to init a project
+   * tool to generate the extension
+2. generate an extension from Python code
+   * (generate a warning if user settings.json does not match gist)
+   * basic Python API
+   * basic Py-TS backend
 
 ## Open Questions
 
