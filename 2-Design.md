@@ -72,7 +72,7 @@ supported (on top of core):
 
 * tool: build the extension (i.e. .vsix) (e.g. `python -m vscode.extension build`)
 * tool: publish the extension (e.g. `python -m vscode.extension publish`)
-* auto-generate TS tests for the extension
+* auto-generate TS tests for the extension (unit/integration/functional/UI)
 * facilitate CI/CD
    + auto-generate config for Python code and/or generated extension code
    + PR checks
