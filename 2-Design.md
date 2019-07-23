@@ -4,7 +4,7 @@ In addition to an overall design, we further split it into phases:
 2. intermediate - supports the most important parts of the manifest and API, for all roles
 3. api complete - supports the full manifest and API
 4. complete - supports language server and debug adapter
-5. extras - more tooling to simplify creating extensions (e.g. generate .vsix)
+5. [extras](https://github.com/ericsnowcurrently/py-vscode-extensions/wiki/2.9-Extras) - more tooling to simplify creating extensions (e.g. generate .vsix)
 
 | phase | roles | manifest | API | LS | DA |
 |-------|-------|----------|-----|:--:|:--:|
@@ -12,7 +12,6 @@ In addition to an overall design, we further split it into phases:
 | intermediate | all | essential-only | essential-only |  |  |
 | api complete | all | all | all |  |  |
 | complete | all | all | all | X | X |
-| extras | all | all | all | X | X |
 
 ## Overall Design
 
@@ -73,15 +72,3 @@ supported (on top of core):
 ### Complete
 
 ...
-
-### Extras
-
-* tool: build the extension (i.e. .vsix) (e.g. `python -m vscode.extension build`)
-* tool: publish the extension (e.g. `python -m vscode.extension publish`)
-* auto-generate TS tests for the extension (unit/integration/functional/UI)
-* facilitate CI/CD
-   + auto-generate config for Python code and/or generated extension code
-   + PR checks
-   + build/publish pipeline
-* debugging the generated extension (map back to Python code)
-* localization
