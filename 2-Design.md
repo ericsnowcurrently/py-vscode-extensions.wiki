@@ -34,6 +34,12 @@ dependencies:
 * a Python binary where the extension is installed (bundled with the extension?)
 * Python 3.7?
 
+Python-TypeScript interop:
+* options:
+   + TS wrapper around wire protocol via network (socket)
+   + TS wrapper around wire protocol via stdio
+   + transpile Python to TypeScript/JavaScript
+* initial: TS wrapper via network
 
 ## Phases
 
