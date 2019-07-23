@@ -12,14 +12,14 @@
 | theme provider | themes, colors |  |  |
 | menu provider | menus |  |  |
 | keybinding provider | keybindings |  |  |
-| view provider | views, viewsContainers | X |  |
-| command provider | commands | X |  |
-| task provider | taskDefinitions | X |  |
+| view provider | views, viewsContainers | 2 |  |
+| command provider | commands | 2 |  |
+| task provider | taskDefinitions | 1 |  |
 | problem matcher provider | problemMatchers, problemPatterns |  |  |
 | language provider | languages, configurationDefaults, grammars, (jsonValidation) |  | language server |
-| debugger provider | debuggers, breakpoints | X | debug adapter |
+| debugger provider | debuggers, breakpoints | 3 | debug adapter |
 | snippet provider | snippets |  |  |
-| resource provider | resourceLabelFormatters | X |  |
+| resource provider | resourceLabelFormatters | 3 |  |
 
 An extension may also provide configuration, but configuration on its own is meaningless.  So the configuration "role" is implied by any other role that requires configuration.
 
