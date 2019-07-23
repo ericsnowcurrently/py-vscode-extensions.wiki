@@ -39,5 +39,6 @@ The goal is to get a minimal-but-functional tool/library out there first.  Then 
 ## Open Questions
 
 * architecture?
-* TS hooks to wrap Python vs. direct Python daemon?
+   * transpile to TypeScript/JavaScript?
+   * TS hooks to wrap Python vs. direct Python daemon?
 * use setup.py/setup.cfg to configure?
