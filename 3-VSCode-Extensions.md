@@ -20,6 +20,7 @@
 | debugger provider |  | debuggers, breakpoints | 3 | debug adapter |
 | snippet provider |  | snippets |  |  |
 | resource provider | X | resourceLabelFormatters | 3 |  |
+| extension pack |  |  |  |  |
 
 An extension may also provide configuration, but configuration on its own is meaningless.  So the configuration "role" is implied by any other role that requires configuration.
 
