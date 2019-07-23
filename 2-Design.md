@@ -17,7 +17,10 @@ In addition to an overall design, we further split it into phases:
 ## Overall Design
 
 objectives:
-* ...
+* make it easy to create VS Code extensions in Python
+* no noticeable performance penalty
+* hide as much inner details as possible (e.g. TS-specifics, TS<-->PY comms)
+* do not inhibit later efforts to expand supported functionality (e.g. low coupling)
 
 workflow:
 1. initialize project (using tool, e.g. `python -m vscode.extension init`)
@@ -36,11 +39,26 @@ dependencies:
 
 ### Core
 
-...
+roles:
+* ...
+
+supported:
+* manifest:
+   + ...
+* hooks (handlers & events):
+   + ...
+* API:
+   + ...
 
 ### Intermediate
 
-...
+supported (on top of core):
+* manifest:
+   + ...
+* hooks (handlers & events):
+   + ...
+* API:
+   + ...
 
 ### API Complete
 
