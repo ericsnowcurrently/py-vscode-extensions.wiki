@@ -34,6 +34,7 @@ The goal is to get a minimal-but-functional tool/library out there first.  Then 
 * make it easy to set up CI on Azure Pipelines
 * debugging the extension
 * exporting functionality to other extensions (via `vscode.extensions.getExtension()`)
+* an extension to help writing extensions in Python
 
 ## Open Questions
 
