@@ -7,20 +7,21 @@
 
 ## Extension Roles
 
-* theme provider (themes, colors)
-* menu provider
-* keybinding provider
-* view provider
-* command provider
-* task provider
-* problem matcher provider
-* language provider
-   * language config provider
-   * config defaults provider
-   * grammar provider
-   * langauge server provider
-* debugger provider (debuggers, breakpoints)
-* snippet provider
+| role | contrib | hooks | other |
+|------|---------|:-----:|-------|
+| theme provider | themes, colors |  |  |
+| menu provider | menus |  |  |
+| keybinding provider | keybindings |  |  |
+| view provider | views, viewsContainers | X |  |
+| command provider | commands | X |  |
+| task provider | taskDefinitions | X |  |
+| problem matcher provider | problemMatchers, problemPatterns |  |  |
+| language provider | languages, configurationDefaults, grammars, (jsonValidation) |  | language server |
+| debugger provider | debuggers, breakpoints | X | debug adapter |
+| snippet provider | snippets |  |  |
+| resource provider | resourceLabelFormatters | X |  |
+
+An extension may also provide configuration, but configuration on its own is meaningless.  So the configuration "role" is implied by any other role that requires configuration.
 
 ## Intersection of Interaction with Extensions
 
