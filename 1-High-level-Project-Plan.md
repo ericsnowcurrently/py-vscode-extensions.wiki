@@ -16,6 +16,12 @@ The goal is to get a minimal-but-functional tool/library out there first.  Then 
 The [design page](https://github.com/ericsnowcurrently/py-vscode-extensions/wiki/2-Design) covers the specifics of what is included in each phase.
 The [project page](https://github.com/ericsnowcurrently/py-vscode-extensions/projects/1) covers the specific tasks.
 
+The initial Proof-of-Concept will support the following:
+* tool to init a project
+* tool to generate a viable extension
+* (Python API)
+* (Py-TS backend)
+
 ## Open Questions
 
 * architecture?
