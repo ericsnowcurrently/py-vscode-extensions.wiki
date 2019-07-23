@@ -26,6 +26,7 @@ The goal is to get a minimal-but-functional tool/library out there first.  Then 
 
 * support more VS Code features in Python API
 * tool - generate a .vsix file (for installation/distribution) from the written-in-Python extension
+* localization
 
 ### Possibilities
 
