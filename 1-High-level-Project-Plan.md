@@ -23,10 +23,10 @@ The "core" phase will start with an effort to quickly deliver a proof-of-concept
 1. generate an installable extension with no code (effectively manifest-only)
    * tool to init a project
    * tool to generate the extension
-2. generate an extension from Python code
-   * (generate a warning if user settings.json does not match gist)
-   * basic Python API
-   * basic Py-TS backend
+2. generate an extension from Python code (basic Python API, basic Py-TS backend)
+   1. `activate()`: generate "hello world" notification
+   2. `activate()`: generate a warning if user settings.json does not match gist (from env var)
+   3. stored value: show gist URL in status bar, cmd to set it, prompt if not set
 
 ## Open Questions
 
