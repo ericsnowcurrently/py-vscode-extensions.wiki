@@ -5,6 +5,7 @@ objectives:
 * hide as much inner details as possible (e.g. TS-specifics, TS<-->PY comms)
 * do not inhibit later efforts to expand supported functionality (e.g. low coupling)
 * maintain high test coverage (to give confidence about reliability)
+* minimize (ideally zero) manual customization required in generated extension code (AKA `.build`)
 
 workflow:
 1. initialize project (using tool, e.g. `python -m vscode.extension init`)
